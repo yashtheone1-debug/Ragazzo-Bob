@@ -8,12 +8,12 @@ body {font-family: 'Inter', sans-serif;font-weight: 700;}
 .navbar nav {display:flex; align-items: center; gap:30px;}
 .navbar nav a {text-decoration: none; color:#e5e5e5; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; transition: 0.3s; }
 .navbar nav a:hover {color: var(--gold)}
-.hero {min-height: 650px; display:flex; align-items: center; position:relative; padding: 100px 10%; background: radial-gradient(circle at 85% 25%, rgba(75, 107, 175, 0.35), transparent 40%); linear-gradient(135deg, #233e70, #101b38 75%, #080b14)}
+.hero {min-height: 650x; display:flex; align-items: center; position:relative; padding: 10px 10%; background: radial-gradient(circle at 85% 25%, rgba(75, 107, 175, 0.35), transparent 40%); linear-gradient(135deg, #233e70, #101b38 75%, #080b14)}
 .hero-content{ max-width:}
 .eyebrow {color: var(--gold); font-size: 13px; font-weight: bold; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 25px;}
 .hero h1 {font-size: clamp(55px, 8vw, 105px); font-weight: 800; line-height: 0.98; letter-spacing: -4px; margin-bottom: 25px;}
 .hero h2 {color: var(--gold); font-size: 30px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 25px;}
-.hero-description { max-width: 750px; font-size: 20px; line-height: 1.8; color:#d5dceb; margin-bottom: 35px;}
+.hero-description { max-width: 750px; font-size: 20px; line-height: 1.8; color:#d5dceb; margin-bottom: 35px; font-family: 'inter', sans-serif; font-weight: 300;}
 .button {display: inline-flex;align-items: center;gap: 15px;text-decoration: none;background: var(--gold);color: #111827;padding: 16px 26px;border-radius: 4px;font-size: 15px;font-weight: bold;letter-spacing: 1px;transition: 0.3s ease;}
 .button span {font-size: 20px;}
 .button-outline {background: transparent;color: white;border: 1px solid var(--gold);}.button-outline:hover {background: var(--gold);color: #111827;}
@@ -36,3 +36,12 @@ body {font-family: 'Inter', sans-serif;font-weight: 700;}
 .feature-card p { font-size:16px; line-height: 1.8; color:var(gray);}
 .card-link {color:var(--gold);margin-top: auto; padding-top: 30px; font-weight: bold;}
 .closing {text-align: center; }
+.bob-image {width: 400px; height: 500px; object-fit: cover; border-radius: 10px; border: 3px solid gold; display: block;  margin: 30px auto;}
+.hero-description {text-align: center;  margin-left: auto; margin-right: auto;}
+@keyframes reveal {from {opacity: 0;transform: translateY(50px);}to {opacity: 1;transform: translateY(0);}}section {animation: reveal 1s ease-out;}
+.Yash.jpg.png-image {width: 400px; height: 500px; object-fit: cover; border-radius: 10px; border: 3px solid gold; display: block;  margin: 30px auto;}
+.hero {min-height: 0vh;padding-top: 0px;margin-top: 0px;}
+.team-gallery {display: flex;justify-content: center;align-items: center;gap: 35px;flex-wrap: wrap;margin-top: 60px;}
+.team-gallery img {width: 280px;height: 380px;object-fit: cover;border-radius: 12px;border: 2px solid #D9AD55;transition: transform 0.4s ease;}
+.team-gallery img:hover {transform: translateY(-10px);}
+.bob-image {border: 3px solid #D9AD55;}
